@@ -1,0 +1,27 @@
+2026-04-07 20:33:36,404 | INFO | Migration started
+2026-04-07 20:33:36,487 | INFO | Connected to Oracle successfully!
+2026-04-07 20:33:36,517 | INFO | Connected to PostgreSQL successfully!
+2026-04-07 20:33:36,517 | INFO | Both connections ready — starting migration...
+2026-04-07 20:33:36,517 | INFO | --- Stage 2: Extracting data from Oracle ---
+2026-04-07 20:33:36,518 | INFO |   Extracted 3 departments
+2026-04-07 20:33:36,519 | INFO |   Extracted 5 employees
+2026-04-07 20:33:36,519 | INFO |   Extracted 5 salaries
+2026-04-07 20:33:36,519 | INFO | --- Stage 3: Transforming data ---
+2026-04-07 20:33:36,520 | INFO |   Transformed 3 departments
+2026-04-07 20:33:36,520 | INFO |   Transformed 5 employees
+2026-04-07 20:33:36,520 | INFO |   Transformed 5 salaries
+2026-04-07 20:33:36,520 | INFO | --- Stage 4: Loading data into PostgreSQL ---
+2026-04-07 20:33:36,523 | INFO |   Cleared existing data from PostgreSQL
+2026-04-07 20:33:36,524 | INFO |   Loaded 3 departments
+2026-04-07 20:33:36,525 | INFO |   Loaded 5 employees
+2026-04-07 20:33:36,526 | INFO |   Loaded 5 salaries
+2026-04-07 20:33:36,526 | INFO |   All data committed to PostgreSQL successfully!
+2026-04-07 20:33:36,526 | INFO | --- Stage 5: Validating migration ---
+2026-04-07 20:33:36,527 | INFO |   Departments — Oracle: 3 | PostgreSQL: 3 | PASS
+2026-04-07 20:33:36,528 | INFO |   Employees  — Oracle: 5 | PostgreSQL: 5 | PASS
+2026-04-07 20:33:36,528 | INFO |   Salaries   — Oracle: 5 | PostgreSQL: 5 | PASS
+2026-04-07 20:33:36,529 | INFO |   Total salary amount — Oracle: $261,000.00 | PostgreSQL: $261,000.00 | PASS
+2026-04-07 20:33:36,529 | INFO | ==================================================
+2026-04-07 20:33:36,529 | INFO |   MIGRATION SUCCESSFUL — all checks passed!
+2026-04-07 20:33:36,529 | INFO | ==================================================
+2026-04-07 20:33:36,531 | INFO | All connections closed.
